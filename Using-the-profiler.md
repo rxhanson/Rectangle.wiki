@@ -1,4 +1,4 @@
-## Get the project running in Xcode (Skip this if you already have it running)
+## Get the project running in Xcode (Skip this if you already have it running in Xcode)
 
 1. Clone the repo
 1. Make sure CocoaPods is installed and up to date on your machine (sudo gem install cocoapods).
