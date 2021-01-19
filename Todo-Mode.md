@@ -8,7 +8,7 @@ defaults write com.knollsoft.Rectangle todo -int 1
 
 It looks like this:
 
-![image](https://user-images.githubusercontent.com/6983/103422756-d607b780-4b57-11eb-96c5-eff3ba2deef8.png)
+![image](https://user-images.githubusercontent.com/6983/105098579-1e333f00-5a5f-11eb-97ef-c93d0eee4684.png)
 
 In Todo Mode, all other movement shortcuts on the primary display will treat the display as shrunken by the size of the todo sidebar.
 
