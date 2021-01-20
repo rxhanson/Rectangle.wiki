@@ -18,3 +18,9 @@ To enable Todo Mode:
 1. In the Rectangle menu, enable Todo Mode.
    
 While in Todo Mode, you can force a reflow of the Todo Mode layout (to correct the placement of some errant windows, for example) by selecting "Reflow Todo" in the Rectangle menu, or activating the associated keyboard shortcut.
+
+You can adjust the width of the todo application with the following command and an app restart:
+
+```bash
+defaults write com.knollsoft.Rectangle todoSidebarWidth -float 400
+```
