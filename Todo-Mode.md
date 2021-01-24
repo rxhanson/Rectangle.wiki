@@ -1,4 +1,4 @@
-New in v0.42, you can use Rectangle to keep a chosen application (presumably, your todo application) visible on the right of your primary screen at all times. 
+New in v0.42, you can use Rectangle to keep a chosen application (presumably, your todo application) visible on the right of your primary screen at all times.
 
 Currently, this feature is hidden. To unhide this feature, execute this Terminal command and restart the app:
 
@@ -24,3 +24,5 @@ You can adjust the width of the todo application with the following command and 
 ```bash
 defaults write com.knollsoft.Rectangle todoSidebarWidth -float 400
 ```
+
+This feature was created by Patrick Collison and Nat Friedman 👍 
